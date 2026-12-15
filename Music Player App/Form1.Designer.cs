@@ -1,6 +1,6 @@
 ﻿namespace Music_Player_App
 {
-    partial class Form1
+    partial class MusicPlayerApp
     {
         /// <summary>
         /// Required designer variable.
@@ -28,13 +28,118 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MusicPlayerApp));
+            this.TopPanel = new System.Windows.Forms.Panel();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.LabelLogo = new System.Windows.Forms.Label();
+            this.listBoxSongs = new System.Windows.Forms.ListBox();
+            this.ButtonSelectSongs = new System.Windows.Forms.Button();
+            this.axWindowsMediaPlayerSongs = new AxWMPLib.AxWindowsMediaPlayer();
+            this.TopPanel.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayerSongs)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // TopPanel
+            // 
+            this.TopPanel.BackColor = System.Drawing.Color.Transparent;
+            this.TopPanel.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("TopPanel.BackgroundImage")));
+            this.TopPanel.Controls.Add(this.pictureBox1);
+            this.TopPanel.Controls.Add(this.LabelLogo);
+            this.TopPanel.Dock = System.Windows.Forms.DockStyle.Top;
+            this.TopPanel.Location = new System.Drawing.Point(0, 0);
+            this.TopPanel.Name = "TopPanel";
+            this.TopPanel.Size = new System.Drawing.Size(799, 56);
+            this.TopPanel.TabIndex = 0;
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.BackColor = System.Drawing.Color.Transparent;
+            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
+            this.pictureBox1.Location = new System.Drawing.Point(752, 12);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(37, 31);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox1.TabIndex = 1;
+            this.pictureBox1.TabStop = false;
+            this.pictureBox1.Click += new System.EventHandler(this.pictureBox1_Click);
+            // 
+            // LabelLogo
+            // 
+            this.LabelLogo.AutoSize = true;
+            this.LabelLogo.BackColor = System.Drawing.Color.Transparent;
+            this.LabelLogo.Font = new System.Drawing.Font("Segoe Script", 11.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.LabelLogo.ForeColor = System.Drawing.Color.AntiqueWhite;
+            this.LabelLogo.Location = new System.Drawing.Point(12, 9);
+            this.LabelLogo.Name = "LabelLogo";
+            this.LabelLogo.Size = new System.Drawing.Size(158, 25);
+            this.LabelLogo.TabIndex = 1;
+            this.LabelLogo.Text = "Music Player App";
+            // 
+            // listBoxSongs
+            // 
+            this.listBoxSongs.BackColor = System.Drawing.Color.AntiqueWhite;
+            this.listBoxSongs.Font = new System.Drawing.Font("Segoe Script", 11.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.listBoxSongs.ForeColor = System.Drawing.Color.Maroon;
+            this.listBoxSongs.FormattingEnabled = true;
+            this.listBoxSongs.ItemHeight = 25;
+            this.listBoxSongs.Location = new System.Drawing.Point(558, 104);
+            this.listBoxSongs.Name = "listBoxSongs";
+            this.listBoxSongs.Size = new System.Drawing.Size(198, 254);
+            this.listBoxSongs.TabIndex = 1;
+            // 
+            // ButtonSelectSongs
+            // 
+            this.ButtonSelectSongs.BackColor = System.Drawing.Color.AntiqueWhite;
+            this.ButtonSelectSongs.Font = new System.Drawing.Font("Segoe Script", 11.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.ButtonSelectSongs.ForeColor = System.Drawing.Color.Maroon;
+            this.ButtonSelectSongs.Location = new System.Drawing.Point(558, 379);
+            this.ButtonSelectSongs.Name = "ButtonSelectSongs";
+            this.ButtonSelectSongs.Size = new System.Drawing.Size(198, 47);
+            this.ButtonSelectSongs.TabIndex = 2;
+            this.ButtonSelectSongs.Text = "Select Songs";
+            this.ButtonSelectSongs.UseVisualStyleBackColor = false;
+            this.ButtonSelectSongs.Click += new System.EventHandler(this.ButtonSelectSongs_Click);
+            // 
+            // axWindowsMediaPlayerSongs
+            // 
+            this.axWindowsMediaPlayerSongs.Enabled = true;
+            this.axWindowsMediaPlayerSongs.Location = new System.Drawing.Point(17, 104);
+            this.axWindowsMediaPlayerSongs.Name = "axWindowsMediaPlayerSongs";
+            this.axWindowsMediaPlayerSongs.OcxState = ((System.Windows.Forms.AxHost.State)(resources.GetObject("axWindowsMediaPlayerSongs.OcxState")));
+            this.axWindowsMediaPlayerSongs.Size = new System.Drawing.Size(484, 322);
+            this.axWindowsMediaPlayerSongs.TabIndex = 3;
+            // 
+            // MusicPlayerApp
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "Form1";
+            this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+            this.ClientSize = new System.Drawing.Size(799, 498);
+            this.Controls.Add(this.axWindowsMediaPlayerSongs);
+            this.Controls.Add(this.ButtonSelectSongs);
+            this.Controls.Add(this.listBoxSongs);
+            this.Controls.Add(this.TopPanel);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.Name = "MusicPlayerApp";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Music Player App";
+            this.TopPanel.ResumeLayout(false);
+            this.TopPanel.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.axWindowsMediaPlayerSongs)).EndInit();
+            this.ResumeLayout(false);
+
         }
 
         #endregion
+
+        private System.Windows.Forms.Panel TopPanel;
+        private System.Windows.Forms.Label LabelLogo;
+        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.ListBox listBoxSongs;
+        private System.Windows.Forms.Button ButtonSelectSongs;
+        private AxWMPLib.AxWindowsMediaPlayer axWindowsMediaPlayerSongs;
     }
 }
 
