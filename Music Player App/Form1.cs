@@ -37,6 +37,12 @@ namespace Music_Player_App
             }
         }
 
+        private void listBoxSongs_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            //Write a code to play music
+            axWindowsMediaPlayerSongs.URL = paths[listBoxSongs.SelectedIndex]; 
+        }
+
         private void pictureBox1_Click(object sender, EventArgs e)
         {
             //code to close the app
